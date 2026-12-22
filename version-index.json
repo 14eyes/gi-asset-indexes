@@ -147,313 +147,313 @@
     "MappedPath": "mapped/game_1.6.50_1.6.51_diff_ekNqVXJyiUSd1GzC.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/game_1.6.50_1.6.51_diff_ekNqVXJyiUSd1GzC.zip_31049740.blk.asset_index.json",
     "Version": "1.6.51-beta",
-    "Coverage": 99.87693557637162
+    "Coverage": 99.89664978015675
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.0.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.0.0.zip_31049740.blk.asset_index.json",
     "Version": "2.0.0",
-    "Coverage": 99.95563232806049
+    "Coverage": 99.97515410371388
   },
   {
     "MappedPath": "mapped/game_2.0.50_2.0.51_diff_1iMPRcIZzJf4y7js.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/game_2.0.50_2.0.51_diff_1iMPRcIZzJf4y7js.zip_31049740.blk.asset_index.json",
     "Version": "2.0.51-beta",
-    "Coverage": 99.95654910786406
+    "Coverage": 99.97493217761388
   },
   {
     "MappedPath": "mapped/game_2.0.51_2.0.52_diff_FXCjpYt31ShLgEoA.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/game_2.0.51_2.0.52_diff_FXCjpYt31ShLgEoA.zip_31049740.blk.asset_index.json",
     "Version": "2.0.52-beta",
-    "Coverage": 99.95856880064964
+    "Coverage": 99.9767985283638
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.1.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.1.0.zip_31049740.blk.asset_index.json",
     "Version": "2.1.0",
-    "Coverage": 99.96027586206897
+    "Coverage": 99.97848275862069
   },
   {
     "MappedPath": "mapped/Yuanshen_2.1.0beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/Yuanshen_2.1.0beta.zip_31049740.blk.asset_index.json",
     "Version": "2.1.0-beta",
-    "Coverage": 99.95238548709646
+    "Coverage": 99.97087112151783
   },
   {
     "MappedPath": "mapped/game_2.1.50_2.1.51_diff_KMTdD3HWgoJVFfN7.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/game_2.1.50_2.1.51_diff_KMTdD3HWgoJVFfN7.zip_31049740.blk.asset_index.json",
     "Version": "2.1.51-beta",
-    "Coverage": 99.8615000608791
+    "Coverage": 99.88483704695807
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.2.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.2.0.zip_31049740.blk.asset_index.json",
     "Version": "2.2.0",
-    "Coverage": 99.90805290334646
+    "Coverage": 99.93194875897393
   },
   {
     "MappedPath": "mapped/YuanShen_2.2.0beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/YuanShen_2.2.0beta.zip_31049740.blk.asset_index.json",
     "Version": "2.2.0-beta",
-    "Coverage": 99.75147387680423
+    "Coverage": 99.7743443789388
   },
   {
     "MappedPath": "mapped/YuanShen_2.2.1beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/YuanShen_2.2.1beta.zip_31049740.blk.asset_index.json",
     "Version": "2.2.1-beta",
-    "Coverage": 99.8615000608791
+    "Coverage": 99.88483704695807
   },
   {
     "MappedPath": "mapped/YuanShen_2.2.3beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/YuanShen_2.2.3beta.zip_31049740.blk.asset_index.json",
     "Version": "2.2.3-beta",
-    "Coverage": 99.90803952741669
+    "Coverage": 99.9319388592745
   },
   {
     "MappedPath": "mapped/YuanShen_2.2.4beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/YuanShen_2.2.4beta.zip_31049740.blk.asset_index.json",
     "Version": "2.2.4-beta",
-    "Coverage": 99.908047648981
+    "Coverage": 99.93194487014976
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.3.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.3.0.zip_31049740.blk.asset_index.json",
     "Version": "2.3.0",
-    "Coverage": 99.88270769044898
+    "Coverage": 99.91089811677884
   },
   {
     "MappedPath": "mapped/YuanShen_2.3.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/YuanShen_2.3.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.3.50-beta",
-    "Coverage": 99.83265204119883
+    "Coverage": 99.86567537173559
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.4.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.4.0.zip_31049740.blk.asset_index.json",
     "Version": "2.4.0",
-    "Coverage": 99.89329668044165
+    "Coverage": 99.92675450098113
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.4.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.4.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.4.50-beta",
-    "Coverage": 99.85852321007769
+    "Coverage": 99.90539013429344
   },
   {
     "MappedPath": "mapped/game_2.4.50_2.4.51_diff_8SAGXYIPrw1xUMDB.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/game_2.4.50_2.4.51_diff_8SAGXYIPrw1xUMDB.zip_31049740.blk.asset_index.json",
     "Version": "2.4.51-beta",
-    "Coverage": 99.85689277899343
+    "Coverage": 99.90415754923414
   },
   {
     "MappedPath": "mapped/game_2.4.0_2.5.0_hdiff_G7AskHSpFPiXwRyU.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/game_2.4.0_2.5.0_hdiff_G7AskHSpFPiXwRyU.zip_31049740.blk.asset_index.json",
     "Version": "2.5.0",
-    "Coverage": 99.8541474373487
+    "Coverage": 99.90203932359242
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.5.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.5.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.5.50-beta",
-    "Coverage": 99.80837813381594
+    "Coverage": 99.86774815645843
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.5.51_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.5.51_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.5.51-beta",
-    "Coverage": 99.80570769438434
+    "Coverage": 99.86501797715123
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.5.52_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.5.52_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.5.52-beta",
-    "Coverage": 99.80541406741831
+    "Coverage": 99.86468919394004
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.5.53_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.5.53_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.5.53-beta",
-    "Coverage": 99.79991670001388
+    "Coverage": 99.85912502347917
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.5.54_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.5.54_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.5.54-beta",
-    "Coverage": 99.79991915100388
+    "Coverage": 99.8591267491762
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.6.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.6.0.zip_31049740.blk.asset_index.json",
     "Version": "2.6.0",
-    "Coverage": 99.80001061168183
+    "Coverage": 99.85919114495965
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.6.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.6.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.6.50-beta",
-    "Coverage": 99.80050751512786
+    "Coverage": 99.87936755807144
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.6.51_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.6.51_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.6.51-beta",
-    "Coverage": 99.7948197846778
+    "Coverage": 99.87985645186457
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.6.52_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.6.52_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.6.52-beta",
-    "Coverage": 99.79600672436725
+    "Coverage": 99.88103642625623
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.6.53_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.6.53_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.6.53-beta",
-    "Coverage": 99.79602263641716
+    "Coverage": 99.88104570574998
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.6.54_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.6.54_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.6.54-beta",
-    "Coverage": 99.7960297960298
+    "Coverage": 99.88104988104988
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.7.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.7.0.zip_31049740.blk.asset_index.json",
     "Version": "2.7.0",
-    "Coverage": 99.79533599981288
+    "Coverage": 99.8803202894144
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.7.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.7.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.7.50-beta",
-    "Coverage": 98.19290760966804
+    "Coverage": 98.4426004636017
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.7.52_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.7.52_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.7.52-beta",
-    "Coverage": 98.14241975308641
+    "Coverage": 98.39683950617284
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.7.53_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.7.53_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.7.53-beta",
-    "Coverage": 98.14144015674316
+    "Coverage": 98.39583176972029
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.7.54_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.7.54_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.7.54-beta",
-    "Coverage": 98.14190123320246
+    "Coverage": 98.3962838024664
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.8.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.8.0.zip_31049740.blk.asset_index.json",
     "Version": "2.8.0",
-    "Coverage": 98.12042804160728
+    "Coverage": 98.37397733804735
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.8.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.8.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.8.50-beta",
-    "Coverage": 96.83079388377558
+    "Coverage": 97.08731980905314
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.8.51_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.8.51_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.8.51-beta",
-    "Coverage": 96.90306606859485
+    "Coverage": 97.1593825590719
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.8.52_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.8.52_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.8.52-beta",
-    "Coverage": 97.25057755332294
+    "Coverage": 97.50812604093912
   },
   {
     "MappedPath": "mapped/GenshinImpact_2.8.53_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_2.8.53_beta.zip_31049740.blk.asset_index.json",
     "Version": "2.8.53-beta",
-    "Coverage": 97.48355445414892
+    "Coverage": 97.74211637973009
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.0.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.0.0.zip_31049740.blk.asset_index.json",
     "Version": "3.0.0",
-    "Coverage": 97.49622976641308
+    "Coverage": 97.75461644156975
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.0.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.0.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.0.50-beta",
-    "Coverage": 93.65440402848645
+    "Coverage": 93.91135383661033
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.0.51_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.0.51_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.0.51-beta",
-    "Coverage": 93.75788356075296
+    "Coverage": 94.01953459389642
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.0.52_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.0.52_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.0.52-beta",
-    "Coverage": 93.81894986206251
+    "Coverage": 94.08032101816907
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.0.53_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.0.53_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.0.53-beta",
-    "Coverage": 93.82646663342852
+    "Coverage": 94.08783936907945
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.1.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.1.0.zip_31049740.blk.asset_index.json",
     "Version": "3.1.0",
-    "Coverage": 93.83072857682144
+    "Coverage": 94.09226123065308
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.0.51.1_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.0.51.1_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.1.50-beta",
-    "Coverage": 93.70989987964474
+    "Coverage": 93.98516496871055
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.2.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.2.0.zip_31049740.blk.asset_index.json",
     "Version": "3.2.0",
-    "Coverage": 93.76130462687438
+    "Coverage": 94.03728338876248
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.2.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.2.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.2.50-beta",
-    "Coverage": 93.80230483333659
+    "Coverage": 94.07707536922291
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.3.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.3.0.zip_31049740.blk.asset_index.json",
     "Version": "3.3.0",
-    "Coverage": 93.8799085878837
+    "Coverage": 94.15447977967337
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.3.50_beta.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.3.50_beta.zip_31049740.blk.asset_index.json",
     "Version": "3.3.50-beta",
-    "Coverage": 93.26244640066255
+    "Coverage": 93.54323345934465
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.4.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.4.0.zip_31049740.blk.asset_index.json",
     "Version": "3.4.0",
-    "Coverage": 93.27689017553485
+    "Coverage": 93.5570641390643
   },
   {
     "MappedPath": "mapped/GenshinImpact_3.5.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.5.0.zip_31049740.blk.asset_index.json",
     "Version": "3.5.0",
-    "Coverage": 94.09104589726923,
+    "Coverage": 94.38392647129493,
     "MappedParts": [
       "mapped/GenshinImpact_3.5.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_3.5.0.zip_31049740.blk.asset_index.json.002"
@@ -463,7 +463,7 @@
     "MappedPath": "mapped/GenshinImpact_3.6.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.6.0.zip_31049740.blk.asset_index.json",
     "Version": "3.6.0",
-    "Coverage": 93.96492897372316,
+    "Coverage": 94.26047132998866,
     "MappedParts": [
       "mapped/GenshinImpact_3.6.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_3.6.0.zip_31049740.blk.asset_index.json.002"
@@ -473,7 +473,7 @@
     "MappedPath": "mapped/GenshinImpact_3.7.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.7.0.zip_31049740.blk.asset_index.json",
     "Version": "3.7.0",
-    "Coverage": 93.1585104851926,
+    "Coverage": 93.45052669696703,
     "MappedParts": [
       "mapped/GenshinImpact_3.7.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_3.7.0.zip_31049740.blk.asset_index.json.002"
@@ -483,7 +483,7 @@
     "MappedPath": "mapped/GenshinImpact_3.8.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_3.8.0.zip_31049740.blk.asset_index.json",
     "Version": "3.8.0",
-    "Coverage": 96.03443379731654,
+    "Coverage": 96.33976620127531,
     "MappedParts": [
       "mapped/GenshinImpact_3.8.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_3.8.0.zip_31049740.blk.asset_index.json.002"
@@ -493,7 +493,7 @@
     "MappedPath": "mapped/GenshinImpact_4.0.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.0.0.zip_31049740.blk.asset_index.json",
     "Version": "4.0.0",
-    "Coverage": 78.48229302659281,
+    "Coverage": 78.76255332590677,
     "MappedParts": [
       "mapped/GenshinImpact_4.0.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.0.0.zip_31049740.blk.asset_index.json.002"
@@ -507,7 +507,7 @@
     "MappedPath": "mapped/GenshinImpact_4.1.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.1.0.zip_31049740.blk.asset_index.json",
     "Version": "4.1.0",
-    "Coverage": 76.32091824783322,
+    "Coverage": 76.59717342078551,
     "MappedParts": [
       "mapped/GenshinImpact_4.1.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.1.0.zip_31049740.blk.asset_index.json.002"
@@ -521,7 +521,7 @@
     "MappedPath": "mapped/GenshinImpact_4.2.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.2.0.zip_31049740.blk.asset_index.json",
     "Version": "4.2.0",
-    "Coverage": 74.00909929874267,
+    "Coverage": 74.28728037949013,
     "MappedParts": [
       "mapped/GenshinImpact_4.2.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.2.0.zip_31049740.blk.asset_index.json.002"
@@ -535,7 +535,7 @@
     "MappedPath": "mapped/GenshinImpact_4.3.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.3.0.zip_31049740.blk.asset_index.json",
     "Version": "4.3.0",
-    "Coverage": 73.06718946942013,
+    "Coverage": 73.33762415506804,
     "MappedParts": [
       "mapped/GenshinImpact_4.3.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.3.0.zip_31049740.blk.asset_index.json.002"
@@ -549,7 +549,7 @@
     "MappedPath": "mapped/GenshinImpact_4.4.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.4.0.zip_31049740.blk.asset_index.json",
     "Version": "4.4.0",
-    "Coverage": 72.12666444137909,
+    "Coverage": 72.4009378380661,
     "MappedParts": [
       "mapped/GenshinImpact_4.4.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.4.0.zip_31049740.blk.asset_index.json.002",
@@ -564,7 +564,7 @@
     "MappedPath": "mapped/GenshinImpact_4.5.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.5.0.zip_31049740.blk.asset_index.json",
     "Version": "4.5.0",
-    "Coverage": 72.56914988391915,
+    "Coverage": 72.85715805345836,
     "MappedParts": [
       "mapped/GenshinImpact_4.5.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.5.0.zip_31049740.blk.asset_index.json.002"
@@ -578,7 +578,7 @@
     "MappedPath": "mapped/GenshinImpact_4.6.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.6.0.zip_31049740.blk.asset_index.json",
     "Version": "4.6.0",
-    "Coverage": 98.96365248226951,
+    "Coverage": 99.37553191489363,
     "MappedParts": [
       "mapped/GenshinImpact_4.6.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.6.0.zip_31049740.blk.asset_index.json.002"
@@ -592,7 +592,7 @@
     "MappedPath": "mapped/GenshinImpact_4.7.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.7.0.zip_31049740.blk.asset_index.json",
     "Version": "4.7.0",
-    "Coverage": 98.98365834606425,
+    "Coverage": 99.39669295801909,
     "MappedParts": [
       "mapped/GenshinImpact_4.7.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.7.0.zip_31049740.blk.asset_index.json.002"
@@ -606,7 +606,7 @@
     "MappedPath": "mapped/GenshinImpact_4.8.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_4.8.0.zip_31049740.blk.asset_index.json",
     "Version": "4.8.0",
-    "Coverage": 97.93180482461999,
+    "Coverage": 98.357899447012,
     "MappedParts": [
       "mapped/GenshinImpact_4.8.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_4.8.0.zip_31049740.blk.asset_index.json.002"
@@ -620,7 +620,7 @@
     "MappedPath": "mapped/GenshinImpact_5.0.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.0.0.zip_31049740.blk.asset_index.json",
     "Version": "5.0.0",
-    "Coverage": 98.88961514042047,
+    "Coverage": 99.32671803119622,
     "MappedParts": [
       "mapped/GenshinImpact_5.0.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.0.0.zip_31049740.blk.asset_index.json.002"
@@ -634,7 +634,7 @@
     "MappedPath": "mapped/GenshinImpact_5.1.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.1.0.zip_31049740.blk.asset_index.json",
     "Version": "5.1.0",
-    "Coverage": 98.87943904852968,
+    "Coverage": 99.31177305743256,
     "MappedParts": [
       "mapped/GenshinImpact_5.1.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.1.0.zip_31049740.blk.asset_index.json.002"
@@ -648,7 +648,7 @@
     "MappedPath": "mapped/GenshinImpact_5.2.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.2.0.zip_31049740.blk.asset_index.json",
     "Version": "5.2.0",
-    "Coverage": 99.06149073570411,
+    "Coverage": 99.49428401614378,
     "MappedParts": [
       "mapped/GenshinImpact_5.2.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.2.0.zip_31049740.blk.asset_index.json.002"
@@ -662,7 +662,7 @@
     "MappedPath": "mapped/GenshinImpact_5.3.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.3.0.zip_31049740.blk.asset_index.json",
     "Version": "5.3.0",
-    "Coverage": 99.06131674800962,
+    "Coverage": 99.48991491383407,
     "MappedParts": [
       "mapped/GenshinImpact_5.3.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.3.0.zip_31049740.blk.asset_index.json.002"
@@ -676,7 +676,7 @@
     "MappedPath": "mapped/GenshinImpact_5.4.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.4.0.zip_31049740.blk.asset_index.json",
     "Version": "5.4.0",
-    "Coverage": 98.99063339600457,
+    "Coverage": 99.43368682938467,
     "MappedParts": [
       "mapped/GenshinImpact_5.4.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.4.0.zip_31049740.blk.asset_index.json.002"
@@ -690,7 +690,7 @@
     "MappedPath": "mapped/GenshinImpact_5.5.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.5.0.zip_31049740.blk.asset_index.json",
     "Version": "5.5.0",
-    "Coverage": 99.05558943746998,
+    "Coverage": 99.49984787555807,
     "MappedParts": [
       "mapped/GenshinImpact_5.5.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.5.0.zip_31049740.blk.asset_index.json.002",
@@ -705,7 +705,7 @@
     "MappedPath": "mapped/GenshinImpact_5.6.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.6.0.zip_31049740.blk.asset_index.json",
     "Version": "5.6.0",
-    "Coverage": 99.0733508046747,
+    "Coverage": 99.51841698115538,
     "MappedParts": [
       "mapped/GenshinImpact_5.6.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.6.0.zip_31049740.blk.asset_index.json.002",
@@ -720,7 +720,7 @@
     "MappedPath": "mapped/GenshinImpact_5.7.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.7.0.zip_31049740.blk.asset_index.json",
     "Version": "5.7.0",
-    "Coverage": 99.07238690224406,
+    "Coverage": 99.51911083634313,
     "MappedParts": [
       "mapped/GenshinImpact_5.7.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.7.0.zip_31049740.blk.asset_index.json.002",
@@ -735,7 +735,7 @@
     "MappedPath": "mapped/GenshinImpact_5.8.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_5.8.0.zip_31049740.blk.asset_index.json",
     "Version": "5.8.0",
-    "Coverage": 99.11238356722109,
+    "Coverage": 99.55580030326678,
     "MappedParts": [
       "mapped/GenshinImpact_5.8.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_5.8.0.zip_31049740.blk.asset_index.json.002",
@@ -750,7 +750,7 @@
     "MappedPath": "mapped/GenshinImpact_6.0.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.0.0.zip_31049740.blk.asset_index.json",
     "Version": "6.0.0",
-    "Coverage": 99.07438686575232,
+    "Coverage": 99.52595340609663,
     "MappedParts": [
       "mapped/GenshinImpact_6.0.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.0.0.zip_31049740.blk.asset_index.json.002",
@@ -765,7 +765,7 @@
     "MappedPath": "mapped/GenshinImpact_6.1.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.1.0.zip_31049740.blk.asset_index.json",
     "Version": "6.1.0",
-    "Coverage": 98.90459293633948,
+    "Coverage": 99.35671029017693,
     "MappedParts": [
       "mapped/GenshinImpact_6.1.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.1.0.zip_31049740.blk.asset_index.json.002",
@@ -780,7 +780,7 @@
     "MappedPath": "mapped/GenshinImpact_6.2.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.2.0.zip_31049740.blk.asset_index.json",
     "Version": "6.2.0",
-    "Coverage": 98.90294935039451,
+    "Coverage": 99.36648063048469,
     "MappedParts": [
       "mapped/GenshinImpact_6.2.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.2.0.zip_31049740.blk.asset_index.json.002",
@@ -795,7 +795,7 @@
     "MappedPath": "mapped/GenshinImpact_6.3.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.3.0.zip_31049740.blk.asset_index.json",
     "Version": "6.3.0",
-    "Coverage": 98.85449588913146,
+    "Coverage": 99.32640404896115,
     "MappedParts": [
       "mapped/GenshinImpact_6.3.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.3.0.zip_31049740.blk.asset_index.json.002",
@@ -810,7 +810,7 @@
     "MappedPath": "mapped/GenshinImpact_6.4.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.4.0.zip_31049740.blk.asset_index.json",
     "Version": "6.4.0",
-    "Coverage": 99.03733255697142,
+    "Coverage": 99.5045360651035,
     "MappedParts": [
       "mapped/GenshinImpact_6.4.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.4.0.zip_31049740.blk.asset_index.json.002",
@@ -825,7 +825,7 @@
     "MappedPath": "mapped/GenshinImpact_6.5.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.5.0.zip_31049740.blk.asset_index.json",
     "Version": "6.5.0",
-    "Coverage": 99.0028891333628,
+    "Coverage": 99.46844058769703,
     "MappedParts": [
       "mapped/GenshinImpact_6.5.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.5.0.zip_31049740.blk.asset_index.json.002",
@@ -840,7 +840,7 @@
     "MappedPath": "mapped/GenshinImpact_6.6.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.6.0.zip_31049740.blk.asset_index.json",
     "Version": "6.6.0",
-    "Coverage": 99.07322365360243,
+    "Coverage": 99.53104695747037,
     "MappedParts": [
       "mapped/GenshinImpact_6.6.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.6.0.zip_31049740.blk.asset_index.json.002",
@@ -855,7 +855,7 @@
     "MappedPath": "mapped/GenshinImpact_6.7.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_6.7.0.zip_31049740.blk.asset_index.json",
     "Version": "6.7.0",
-    "Coverage": 99.07294166952414,
+    "Coverage": 99.52194536518459,
     "MappedParts": [
       "mapped/GenshinImpact_6.7.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_6.7.0.zip_31049740.blk.asset_index.json.002",
@@ -872,7 +872,7 @@
     "MappedPath": "mapped/GenshinImpact_7.0.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_7.0.0.zip_31049740.blk.asset_index.json",
     "Version": "7.0.0",
-    "Coverage": 99.06125417158252,
+    "Coverage": 99.50956232708785,
     "MappedParts": [
       "mapped/GenshinImpact_7.0.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_7.0.0.zip_31049740.blk.asset_index.json.002",
@@ -889,7 +889,7 @@
     "MappedPath": "mapped/GenshinImpact_7.1.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_7.1.0.zip_31049740.blk.asset_index.json",
     "Version": "7.1.0",
-    "Coverage": 99.04278782146375,
+    "Coverage": 99.49175967068405,
     "MappedParts": [
       "mapped/GenshinImpact_7.1.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_7.1.0.zip_31049740.blk.asset_index.json.002",
@@ -906,7 +906,7 @@
     "MappedPath": "mapped/GenshinImpact_7.2.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_7.2.0.zip_31049740.blk.asset_index.json",
     "Version": "7.2.0",
-    "Coverage": 99.04101043434747,
+    "Coverage": 99.48377705796034,
     "MappedParts": [
       "mapped/GenshinImpact_7.2.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_7.2.0.zip_31049740.blk.asset_index.json.002",
@@ -923,7 +923,7 @@
     "MappedPath": "mapped/GenshinImpact_7.3.0.zip_31049740.blk.asset_index.json",
     "RawPath": "raw/GenshinImpact_7.3.0.zip_31049740.blk.asset_index.json",
     "Version": "7.3.0",
-    "Coverage": 99.00195243210523,
+    "Coverage": 99.44767920242198,
     "MappedParts": [
       "mapped/GenshinImpact_7.3.0.zip_31049740.blk.asset_index.json.001",
       "mapped/GenshinImpact_7.3.0.zip_31049740.blk.asset_index.json.002",
